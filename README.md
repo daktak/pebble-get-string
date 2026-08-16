@@ -16,7 +16,7 @@ https://github.com/daktak/MinimalAnalog
 ### C
 
 ```c
-#include <pebble-get-string.h>
+#include <pebble-get-string/pebble-get-string.h>
 
 static void my_handler(const char *value, GetStringStatus status, int message_id) {
   if (status == GetStringStatusAvailable) {

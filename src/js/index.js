@@ -18,7 +18,7 @@ GetString.prototype.appMessageHandler = function (e) {
     Pebble.sendAppMessage(
       { GS_RESULT: xhr.responseText, GS_ID: id },
       function () {},
-      function () {},
+      function () {}
     );
   };
   xhr.send();
