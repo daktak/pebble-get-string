@@ -1,0 +1,40 @@
+{
+  "name": "pebble-get-string",
+  "description": "Pebble library to fetch a string from a URL and return its value",
+  "author": "daktak",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/daktak/pebble-get-string"
+  },
+  "version": "0.1.0",
+  "files": [
+    "dist.zip"
+  ],
+  "keywords": [
+    "pebble-package"
+  ],
+  "dependencies": {
+    "pebble-events": "^1.0.0"
+  },
+  "pebble": {
+    "projectType": "package",
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "gabbro",
+      "flint"
+    ],
+    "resources": {
+      "media": []
+    },
+    "messageKeys": [
+      "GS_FETCH_URL",
+      "GS_RESULT",
+      "GS_ID"
+    ]
+  }
+}
